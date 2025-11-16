@@ -1,0 +1,7 @@
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\repository\HealthDataRepository.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\model\AsrmEntry.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\model\UserPreferences.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\model\InsightSummary.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\repository\UserPreferencesRepository.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\repository\PatternAnalysisRepository.kt
+C:\Users\MarkJ\AndroidStudioProjects\AuraTrack\domain\src\main\java\com\auratrack\domain\model\EngineeredFeature.kt
